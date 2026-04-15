@@ -1,0 +1,16 @@
+id                   | bigint
+user_id              | bigint
+zone_id              | bigint
+work_date            | date
+shift_start          | time
+shift_end            | time
+shift_type           | varchar(20)
+day_type             | varchar(20)
+description          | text
+latitude             | decimal(10,8)
+longitude            | decimal(11,8)
+status               | enum('active','completed','cancelled','inactive')
+created_by           | bigint
+updated_by           | bigint
+created_at           | timestamp
+updated_at           | timestamp
